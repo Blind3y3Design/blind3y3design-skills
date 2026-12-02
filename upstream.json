@@ -9,7 +9,7 @@
         "from": "LICENSE",
         "to": "LICENSES/mattpocock-skills-MIT.txt"
       },
-      "syncedFrom": "49dd158d1076134a641b33efb035946536778336"
+      "syncedFrom": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     {
       "name": "frontend-design",
@@ -27,7 +27,7 @@
         "from": "pstack/LICENSE",
         "to": "LICENSES/pstack-MIT.txt"
       },
-      "syncedFrom": "ccb5507cec1546dc88135c1139c811e6c59115ba"
+      "syncedFrom": "398a4386fc824cb5e5aa538b156fccc93c73857a"
     }
   ]
 }
